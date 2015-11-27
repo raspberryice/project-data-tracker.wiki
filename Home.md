@@ -26,3 +26,8 @@
     - [ ] mark defect as removed 
     - [ ] view removed defect report
     - [ ] show number of defects not yet removed  
+- [ ] Manage session 
+    - [ ] show all sessions type and time
+    - [ ] show all defects name 
+    - [ ] edit session summary 
+    - [ ] edit defect report
